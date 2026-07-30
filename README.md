@@ -11,7 +11,7 @@ Building scalable products, , 125,000 sq. ft. Technology-Driven Manufacturing Fa
 
 # 🏢 About the Company
 
-**Colorplast System PVT LMT** At Colorplast, we go beyond manufacturing, we build integrated solutions that power the digital ecosystem.
+**Colorplast System PVT LDT** At Colorplast, we go beyond manufacturing, we build integrated solutions that power the digital ecosystem.
 
 - Payments & Loyality
 - Connectivity & IoT
